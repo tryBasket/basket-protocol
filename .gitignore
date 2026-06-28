@@ -1,0 +1,10 @@
+# tooling
+.DS_Store
+*.log
+
+# node (web/ has its own too)
+node_modules/
+
+# env
+.env
+.env.local
